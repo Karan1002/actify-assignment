@@ -72,7 +72,11 @@ This project was developed as a React.js technical assignment to demonstrate pra
 
 **Karan Sakhat**
 
-GitHub: [Your GitHub Profile](https://github.com/)
+Live Demo
+
+Live Website: https://student-desk-plum.vercel.app
+
+GitHub Repository: https://github.com/Karan1002/actify-assignment
 
 ---
 
